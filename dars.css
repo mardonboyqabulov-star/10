@@ -1,0 +1,23 @@
+table, td,tr,th{
+    border: 2px solid blue;
+    border-collapse: collapse;
+    text-align: center;
+    margin: 10px auto;
+    padding: th,10px;
+}
+.th1{
+    writing-mode: sideways-lr;
+    text-orientation: mixed;
+}
+
+
+
+
+
+
+
+
+
+
+
+

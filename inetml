@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dars.css">
+</head>
+<body>
+    <table>
+        <tr>
+            <th>Kun</th>
+            <th>№</th>
+            <th>Fanlar</th>
+            <th>Uyga vazifalar</th>
+            <th>Ballar</th>
+            <th>imzo</th>
+        </tr>
+<tr>
+    <th class="th1"rowspan="7"> Dushanba</th>
+</tr>
+        <tr>
+        <td>1</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+
+
+        </tr>
+        <tr>
+            <td>3</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+        <tr>
+            <td>4</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+        <tr>
+            <td>5</td>
+            <td></td>
+            <td></td>
+            <td></td>
+           
+        </tr>
+        <tr>
+            <td>6</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+    <table>
+        <table>
+        <tr>
+            <th>Kun</th>
+            <th>№</th>
+            <th>Fanlar</th>
+            <th>Uyga vazifalar</th>
+            <th>Ballar</th>
+            <th>imzo</th>
+        </tr>
+<tr>
+    <th class="th1"rowspan="7"> Seshanba</th>
+</tr>
+        <tr>
+        <td>1</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+
+
+        </tr>
+        <tr>
+            <td>3</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+        <tr>
+            <td>4</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+        <tr>
+            <td>5</td>
+            <td></td>
+            <td></td>
+            <td></td>
+           
+        </tr>
+        <tr>
+            <td>6</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+    <table>
+        <table>
+        <tr>
+            <th>Kun</th>
+            <th>№</th>
+            <th>Fanlar</th>
+            <th>Uyga vazifalar</th>
+            <th>Ballar</th>
+            <th>imzo</th>
+        </tr>
+<tr>
+    <th class="th1"rowspan="7">Chorshanba</th>
+</tr>
+        <tr>
+        <td>1</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+
+
+        </tr>
+        <tr>
+            <td>3</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+        <tr>
+            <td>4</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+        <tr>
+            <td>5</td>
+            <td></td>
+            <td></td>
+            <td></td>
+           
+        </tr>
+        <tr>
+            <td>6</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+    <table>
+        <table>
+        <tr>
+            <th>Kun</th>
+            <th>№</th>
+            <th>Fanlar</th>
+            <th>Uyga vazifalar</th>
+            <th>Ballar</th>
+            <th>imzo</th>
+        </tr>
+<tr>
+    <th class="th1"rowspan="7">Payshanba</th>
+</tr>
+        <tr>
+        <td>1</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+
+
+        </tr>
+        <tr>
+            <td>3</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+        <tr>
+            <td>4</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+        <tr>
+            <td>5</td>
+            <td></td>
+            <td></td>
+            <td></td>
+           
+        </tr>
+        <tr>
+            <td>6</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+    <table>
+        <table>
+        <tr>
+            <th>Kun</th>
+            <th>№</th>
+            <th>Fanlar</th>
+            <th>Uyga vazifalar</th>
+            <th>Ballar</th>
+            <th>imzo</th>
+        </tr>
+<tr>
+    <th class="th1"rowspan="7">Juma</th>
+</tr>
+        <tr>
+        <td>1</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+
+
+        </tr>
+        <tr>
+            <td>3</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+        <tr>
+            <td>4</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+        <tr>
+            <td>5</td>
+            <td></td>
+            <td></td>
+            <td></td>
+           
+        </tr>
+        <tr>
+            <td>6</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+    <table><table>
+        <tr>
+            <th>Kun</th>
+            <th>№</th>
+            <th>Fanlar</th>
+            <th>Uyga vazifalar</th>
+            <th>Ballar</th>
+            <th>imzo</th>
+        </tr>
+<tr>
+    <th class="th1"rowspan="7">Shanba</th>
+</tr>
+        <tr>
+        <td>1</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+
+
+        </tr>
+        <tr>
+            <td>3</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+        <tr>
+            <td>4</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+        <tr>
+            <td>5</td>
+            <td></td>
+            <td></td>
+            <td></td>
+           
+        </tr>
+        <tr>
+            <td>6</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+    <table>
+</body>
+
+
+
+
+
+</html>    
